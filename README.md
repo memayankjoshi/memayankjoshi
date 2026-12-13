@@ -1,6 +1,6 @@
 ### Mayank Joshi
 
-Mechanical Engineering undergrad at IIT Delhi. I work on machine learning, quantitative finance and tooling for AI agents.
+Senior at IIT Delhi (Production & Industrial Engineering), incoming analyst at BlackRock. I work on machine learning, quantitative finance and tooling for AI agents.
 
 **Projects**
 
