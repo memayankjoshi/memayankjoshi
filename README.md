@@ -1,15 +1,18 @@
-## Hi there 👋
-# 💫 About Me:
-I'm Mayank Joshi, B.Tech student at IIT Delhi, passionate about Machine Learning, Data Science, and Finance. I love working with mathematics and algorithms and enjoy solving complex problems using data-driven approaches.<br><br>I have experience in Python, Java, SQL, and frameworks like PyTorch and Sklearn. I’ve worked on various ML projects, including Kaggle competitions and know Transformers and Neural Networks.<br><br>Beyond academics, I enjoy playing the guitar and flute, participating in cultural events, and following sports. Always eager to learn and collaborate, I’m excited about opportunities in AI, finance and tech-driven innovations!<br><br>
+### Mayank Joshi
 
+Mechanical Engineering undergrad at IIT Delhi. I work on machine learning, quantitative finance and tooling for AI agents.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/memayankjoshi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:heymemayank@gmail.com) 
+**Projects**
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) 
+- [IACP](https://github.com/memayankjoshi/IACP): Go proxy that trims multi-agent LLM chat history to save tokens
+- [autonomous-rocket-landing](https://github.com/memayankjoshi/autonomous-rocket-landing): PPO agent landing a rocket, with reward shaping experiments
+- [opencode-orchestrator](https://github.com/memayankjoshi/opencode-orchestrator): multi-agent setup for OpenCode
+- [ml-from-scratch](https://github.com/memayankjoshi/ml-from-scratch): classic ML, a tiny autograd engine and a BPE tokenizer
+- [finance-notebooks](https://github.com/memayankjoshi/finance-notebooks): overnight-return effect, futures and options pricing
+- Birdsong generation (B.Tech project, private): VAE + Markov model for nightingale song. [Dataset on Kaggle](https://www.kaggle.com/datasets/justmayank/cnbd-100)
 
-### ✍️ Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+Contributing to [PyMC](https://github.com/pymc-devs/pymc).
 
+Python · PyTorch · Go · Java · SQL
 
+[Website](https://memayankjoshi.github.io) · [LinkedIn](https://linkedin.com/in/memayankjoshi) · [Email](mailto:heymemayank@gmail.com)
