@@ -11,7 +11,7 @@ Senior at IIT Delhi (Production & Industrial Engineering), incoming analyst at B
 - [finance-notebooks](https://github.com/memayankjoshi/finance-notebooks): overnight-return effect, futures and options pricing
 - Birdsong generation (B.Tech project, private): VAE + Markov model for nightingale song. [Dataset on Kaggle](https://www.kaggle.com/datasets/justmayank/cnbd-100)
 
-Working towards GSoC with [PyMC](https://github.com/pymc-devs/pymc).
+Learning the internals of [PyMC](https://github.com/pymc-devs/pymc).
 
 Python · PyTorch · Go · Java · SQL
 
